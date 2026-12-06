@@ -1,79 +1,33 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sonalika Pal</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
-            text-align: center;
-            padding: 50px;
-        }
-        .container {
-            background: white;
-            max-width: 600px;
-            margin: auto;
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-        }
+<div align="center">
 
-        h1 {
-            color: #222;
-        }
+# SONALIKA PAL
 
-        h2 {
-            color: #555;
-        }
+### Aspiring AI Engineer | Future AI Scientist
 
-        p {
-            font-size: 18px;
-            line-height: 1.6;
-        }
+*Dream Big • Think Deep • Build the Future*
 
-        .btn {
-            display: inline-block;
-            padding: 12px 25px;
-            background: #24292e;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            margin-top: 15px;
-        }
+<img src="assets/sonalika-banner.gif" width="100%" alt="AI Scientist Banner"/>
 
-        .btn:hover {
-            background: #555;
-        }
-    </style>
-</head>
+---
 
-<body>
+## 🧠 My Vision
 
-    <div class="container">
+Exploring Artificial Intelligence and building
+intelligent solutions through research and innovation.
 
-        <h1>Hi , I'm Sonalika Pal</h1>
+## 💻 Technical Interests
 
-        <h2>MCA | Artificial Intelligence & Machine Learning</h2>
+Python • Machine Learning • Deep Learning
+Artificial Intelligence • Data Science
 
-        <p>
-            Welcome to my GitHub profile!
-            I am an MCA AIML student interested in
-            Artificial Intelligence, Machine Learning,
-            Python and Data Structures & Algorithms.
-        </p>
+## 🔬 My Scientist Journey
 
-        <p>
-             Learning |  Coding |  AI & ML
-        </p>
+Learn → Code → Experiment → Research → Innovate
 
-        <a class="btn" href="https://github.com/">
-            Visit My GitHub
-        </a>
+## 🚀 My Goal
 
-    </div>
+To become a skilled AI Engineer and grow into
+an AI Scientist who creates meaningful technology.
 
-</body>
-</html>
+</div>
